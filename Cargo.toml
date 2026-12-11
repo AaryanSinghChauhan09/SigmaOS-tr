@@ -1,0 +1,23 @@
+[package]
+name = "sigmaos-tr"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.75"
+authors = ["SigmaOS Contributors"]
+description = "SigmaOS tr — translate or delete characters"
+license = "GPL-3.0-or-later"
+publish = false
+
+[lib]
+name = "sigmaos_tr"
+path = "src/lib.rs"
+crate-type = ["rlib"]
+
+[[bin]]
+name = "tr"
+path = "src/main.rs"
+
+[dependencies]
+
+[dev-dependencies]
+pretty_assertions = "1.4"

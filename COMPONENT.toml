@@ -1,0 +1,17 @@
+[component]
+name = "SigmaOS-tr"
+tier = 2
+stability = "stable"
+language = "rust"
+license = "GPL-3.0-or-later"
+description = "tr(1)-compatible character translation"
+upstream = []
+
+[contract]
+provides = ["tr"]
+depends_on = []
+
+[maturity]
+status = "Implemented"
+test_evidence = "8 integration tests; verified vs GNU tr"
+next_milestone = "Maintained"
