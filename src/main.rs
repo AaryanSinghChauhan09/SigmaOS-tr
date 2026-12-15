@@ -95,9 +95,23 @@ const LONG_OPTS: &[(&str, u8)] = &[
     ("version", 1),
 ];
 
+fn with_translation_note_string(mut s: String) -> String {
+    if !sigmaos_tr::lc_messages_is_en() {
+        if let Some(i) = s.find("\nFull documentation") {
+            let tail = s.split_off(i + 1);
+            s.push_str("Report any translation bugs to <https://translationproject.org/team/>\n");
+            s.push_str(&tail);
+        }
+    }
+    s
+}
+
 fn print_help() -> ! {
     let p = String::from_utf8_lossy(&prog()).into_owned();
-    print!("{}", HELP.replace("{prog}", &p));
+    print!(
+        "{}",
+        with_translation_note_string(HELP.replace("{prog}", &p))
+    );
     let _ = std::io::stdout().flush();
     std::process::exit(0);
 }
