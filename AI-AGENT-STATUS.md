@@ -8,11 +8,11 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-tr
 - **Description:** tr(1)-compatible character translation
-- **Implementation:** Rust crate — 2 source file(s), ~317 LOC
+- **Implementation:** Rust crate — 2 source file(s), ~2072 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 1
 - **Last commit:** docs: add current working and connection status (2026-12-12)
-- **Working tree:** clean
+- **Working tree:** 4 uncommitted change(s)
 
 ## Connection status
 
