@@ -24,3 +24,7 @@ cargo fmt --check
 ## Component notes
 
 - tr(1)-compatible character translation
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-tr-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
