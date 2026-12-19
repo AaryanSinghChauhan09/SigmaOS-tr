@@ -1,6 +1,6 @@
 ---
 name: sigmaos-tr-maintenance
-description: Maintain SigmaOS-tr (system): tr(1)-compatible character translation
+description: "Maintain SigmaOS-tr (system): tr(1)-compatible character translation"
 ---
 
 # SigmaOS-tr Maintenance & Parity Skill
