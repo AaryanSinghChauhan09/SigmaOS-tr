@@ -4,7 +4,7 @@ tr(1)-compatible character translation
 
 ## Overview
 
-`SigmaOS-tr` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-tr` — tr(1)-compatible character translation. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
