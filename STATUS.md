@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  tr
+- Provides:  `tr`
 - Depends on:  
 - Interconnect hook: `tools-sigmaos.sh`
 
