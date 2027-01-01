@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: tr(1)-compatible character translation
- tr(1)-compatible character translation
+ SigmaOS component: tr(1)-compatible character translation
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
